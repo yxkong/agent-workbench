@@ -1,0 +1,18 @@
+{
+  "id": "create-ppt",
+  "version": "1.1.0",
+  "title": "PPT 演示文稿",
+  "category": "办公",
+  "workflows": {
+    "make": {
+      "title": "制作 PPT",
+      "entry": false,
+      "steps": [
+        {
+          "action": "office.ppt",
+          "label": "PPT 演示文稿"
+        }
+      ]
+    }
+  }
+}

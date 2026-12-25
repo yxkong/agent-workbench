@@ -1,0 +1,25 @@
+{
+  "id": "create-image",
+  "version": "1.2.0",
+  "title": "图片制作",
+  "category": "创作",
+  "workflows": {
+    "make": {
+      "title": "封面排版",
+      "reviewSubjects": [
+        "封面",
+        "原图",
+        "图片",
+        "海报",
+        "照片"
+      ],
+      "entry": false,
+      "steps": [
+        {
+          "action": "media.image.make",
+          "label": "封面排版"
+        }
+      ]
+    }
+  }
+}

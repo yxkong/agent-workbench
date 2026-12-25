@@ -1,0 +1,25 @@
+{
+  "id": "create-video",
+  "version": "1.2.0",
+  "title": "视频制作",
+  "category": "创作",
+  "workflows": {
+    "make": {
+      "title": "动态标题短片",
+      "reviewSubjects": [
+        "视频",
+        "片头",
+        "原片",
+        "影片",
+        "短片"
+      ],
+      "entry": false,
+      "steps": [
+        {
+          "action": "media.video.make",
+          "label": "动态标题短片"
+        }
+      ]
+    }
+  }
+}

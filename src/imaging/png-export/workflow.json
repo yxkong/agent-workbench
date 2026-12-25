@@ -1,0 +1,38 @@
+{
+  "id": "png-export",
+  "title": "PNG 编码",
+  "version": "1.0.0",
+  "workflows": {
+    "convert": {
+      "title": "保留原尺寸并转换",
+      "entry": true,
+      "steps": [
+        {
+          "action": "image.read",
+          "label": "读取图片"
+        },
+        {
+          "action": "image.copy",
+          "label": "保留原尺寸"
+        },
+        {
+          "call": "png-export/encode"
+        }
+      ]
+    },
+    "encode": {
+      "title": "编码并核验 PNG",
+      "entry": false,
+      "steps": [
+        {
+          "action": "png.encode",
+          "label": "生成 PNG"
+        },
+        {
+          "action": "png.check",
+          "label": "核验尺寸"
+        }
+      ]
+    }
+  }
+}

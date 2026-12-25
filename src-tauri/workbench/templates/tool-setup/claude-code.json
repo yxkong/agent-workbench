@@ -1,0 +1,1 @@
+{"schema_version":1,"template_id":"claude-code-v1","template_version":"1.0.0","tool":"claude-code","adapter_schema":"claude_settings_v1","engine_contract_version":1,"client_min":"2.1.242","client_max":"3.0.0","slots":["default","opus","sonnet","haiku","subagent"],"context_default":400000,"compact_policy":"work_window"}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "project": {"title":"","audience":"","placement":"","duration_seconds":null,"aspect_ratio":"","resolution":"","audio":""},
+  "continuity": {"subject":"","wardrobe":"","palette":"","scene":"","style":"","references":[]},
+  "shots": [
+    {"id":1,"duration_seconds":null,"aspect_ratio":"","shot":"","camera":"","subject":"","action":"","scene":"","lighting":"","audio":"","continuity":"","prompt":"","references":[],"task_id":null,"status":"planned"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "text-assistant",
+  "name": "文本助手",
+  "description": "使用指定模型回答问题、整理要点或改写文本。",
+  "model": "default",
+  "skills": ["text-reply"],
+  "workflow": "text-reply/answer",
+  "instructions": "按用户要求处理本次输入，直接给出简明、准确的答复。信息不足时说明缺少的条件。"
+}

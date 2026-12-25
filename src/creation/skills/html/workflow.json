@@ -1,0 +1,18 @@
+{
+  "id": "create-html",
+  "version": "1.0.0",
+  "title": "HTML 网页",
+  "category": "办公",
+  "workflows": {
+    "make": {
+      "title": "制作 HTML",
+      "entry": false,
+      "steps": [
+        {
+          "action": "office.html",
+          "label": "HTML 网页"
+        }
+      ]
+    }
+  }
+}

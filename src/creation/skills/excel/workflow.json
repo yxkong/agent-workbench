@@ -1,0 +1,18 @@
+{
+  "id": "create-excel",
+  "version": "1.1.0",
+  "title": "Excel 表格",
+  "category": "办公",
+  "workflows": {
+    "make": {
+      "title": "制作 Excel",
+      "entry": false,
+      "steps": [
+        {
+          "action": "office.excel",
+          "label": "Excel 表格"
+        }
+      ]
+    }
+  }
+}

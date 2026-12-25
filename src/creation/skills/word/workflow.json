@@ -1,0 +1,18 @@
+{
+  "id": "create-word",
+  "version": "1.1.0",
+  "title": "Word 文档",
+  "category": "办公",
+  "workflows": {
+    "make": {
+      "title": "制作 Word",
+      "entry": false,
+      "steps": [
+        {
+          "action": "office.word",
+          "label": "Word 文档"
+        }
+      ]
+    }
+  }
+}

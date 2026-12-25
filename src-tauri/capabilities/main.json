@@ -1,0 +1,7 @@
+{
+  "identifier": "main-window",
+  "windows": [
+    "workbench"
+  ],
+  "permissions": []
+}

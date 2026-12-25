@@ -1,0 +1,1 @@
+{"schema_version":1,"template_id":"deepseek-harness-v1","template_version":"1.0.0","tool":"deepseek-harness","adapter_schema":"deepseek_harness_profiles_v1","engine_contract_version":1,"client_min":"0.2.2-rc.1","client_max":"0.2.3","slots":["default"],"context_default":400000,"compact_policy":"native"}

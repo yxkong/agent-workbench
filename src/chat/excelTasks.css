@@ -1,0 +1,58 @@
+.excel-tasks,
+.excel-editor {
+  display: grid;
+  gap: 12px;
+}
+
+.excel-tasks.modal-body {
+  padding-top: 14px;
+}
+.excel-detail-actions {
+  margin-top: 12px;
+}
+.excel-tasks p {
+  margin: 0;
+}
+.excel-tasks label {
+  display: grid;
+  flex: 1 1 220px;
+  min-width: 0;
+  gap: 6px;
+}
+.excel-tasks textarea {
+  min-height: 95px;
+  resize: vertical;
+  width: 100%;
+  font: inherit;
+}
+.excel-tasks .excel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px;
+}
+.excel-tasks .excel-evidence {
+  margin-top: 14px;
+  color: var(--muted);
+}
+.excel-tasks .excel-evidence summary {
+  cursor: pointer;
+}
+.excel-tasks code {
+  overflow-wrap: anywhere;
+}
+.excel-original {
+  margin: 8px 0;
+  overflow-x: auto;
+}
+.excel-original table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 6px;
+}
+.excel-original th,
+.excel-original td {
+  border: 1px solid var(--line);
+  padding: 5px 8px;
+  text-align: left;
+}

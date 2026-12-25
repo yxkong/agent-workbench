@@ -1,0 +1,1 @@
+{"schema_version":1,"template_id":"codex-v1","template_version":"1.2.0","tool":"codex","adapter_schema":"codex_config_profile_file_v1","engine_contract_version":2,"client_min":"0.157.1","client_max":"0.172.0","slots":["default"],"context_default":400000,"compact_policy":"eighty_percent"}

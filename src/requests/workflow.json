@@ -1,0 +1,25 @@
+{
+  "id": "request-match",
+  "title": "请求记录定位",
+  "version": "1.0.0",
+  "workflows": {
+    "find": {
+      "title": "查询请求记录",
+      "entry": true,
+      "steps": [
+        {
+          "action": "requests.parse",
+          "label": "检查日志"
+        },
+        {
+          "action": "requests.exact",
+          "label": "匹配所选字段"
+        },
+        {
+          "action": "requests.report",
+          "label": "生成摘要"
+        }
+      ]
+    }
+  }
+}

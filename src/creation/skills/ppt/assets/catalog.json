@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "note": "内容为虚构示例；模板可编辑，图表为原生对象。",
+  "templates": [
+    {
+      "id": "evergreen",
+      "file": "assets/templates/evergreen-mobility.potx",
+      "name": "evergreen · 场景提案",
+      "slides": 9,
+      "use": "图像封面与完整提案，含原生图表、时间线与对比布局"
+    },
+    {
+      "id": "ink",
+      "file": "assets/templates/ink-mobility.potx",
+      "name": "ink · 场景提案",
+      "slides": 9,
+      "use": "图像封面与完整提案，含原生图表、时间线与对比布局"
+    },
+    {
+      "id": "ochre",
+      "file": "assets/templates/ochre-mobility.potx",
+      "name": "ochre · 场景提案",
+      "slides": 9,
+      "use": "图像封面与完整提案，含原生图表、时间线与对比布局"
+    },
+    {
+      "id": "crimson",
+      "file": "assets/templates/crimson-mobility.potx",
+      "name": "crimson · 场景提案",
+      "slides": 9,
+      "use": "图像封面与完整提案，含原生图表、时间线与对比布局"
+    },
+    {
+      "id": "editorial-decision",
+      "preset": "ochre",
+      "file": "assets/templates/editorial-decision.potx",
+      "name": "编辑型 · 决策简报",
+      "slides": 5,
+      "use": "文字封面，方案对比、阶段安排与决策请求，适合短会议汇报"
+    }
+  ]
+}

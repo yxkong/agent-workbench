@@ -1,0 +1,130 @@
+.template-choice,
+.template-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.template-choice {
+  margin: 0 0 10px;
+}
+.template-choice button.sub {
+  max-width: calc(100% - 44px);
+  min-width: 0;
+  padding: 4px 9px;
+}
+.template-choice span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.template-choice small,
+.template-library small {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+dialog:has(.template-library) {
+  width: 880px;
+}
+.template-library {
+  padding: 16px 22px;
+  display: grid;
+  grid-template-columns: minmax(156px, 29%) 1fr;
+  gap: 20px;
+  overflow: auto;
+}
+.template-library > section {
+  min-width: 0;
+}
+.template-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.template-list button {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 14px;
+  background: transparent;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.template-list button[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  border-color: var(--accent);
+}
+.template-library label {
+  justify-content: flex-start;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 14px;
+  gap: 8px;
+}
+.compose .template-library label input[type='radio'] {
+  width: 16px;
+  height: 16px;
+  min-height: 16px;
+  padding: 0;
+  margin: 0;
+  flex: 0 0 16px;
+  accent-color: var(--accent);
+}
+.template-library .file-pages {
+  width: min(100%, 72dvh);
+  margin-top: 0;
+}
+.template-library section > small {
+  background: none;
+  padding: 0;
+  line-height: 1.6;
+}
+.template-list button small {
+  background: none;
+  padding: 0;
+}
+.template-library .template-tools {
+  margin-top: 16px;
+}
+.template-tools button.primary {
+  margin: 0 0 0 auto;
+  width: auto;
+}
+@media (max-width: 640px) {
+  .template-library {
+    display: flex;
+    flex-direction: column;
+  }
+  .template-list {
+    max-height: 146px;
+    overflow: auto;
+    flex-shrink: 0;
+  }
+}
+
+.office-formats {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 0 0 10px;
+}
+.office-formats button {
+  background: transparent;
+  color: var(--muted);
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+.office-formats button[aria-pressed='true'],
+.office-formats button:hover {
+  color: var(--accent);
+  background: color-mix(in srgb, currentColor 9%, transparent);
+}
+.library-formats {
+  margin: 16px 20px 0;
+}

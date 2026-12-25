@@ -1,0 +1,84 @@
+{
+  "id": "project",
+  "title": "项目分析与修改",
+  "version": "1.0.0",
+  "category": "开发",
+  "workflows": {
+    "plan": {
+      "form": {"version":1,"fields":[],"dictionaries":[]},
+      "title": "项目架构与规划",
+      "entry": true,
+      "steps": [
+        {
+          "action": "project.prepare",
+          "label": "核对源码范围"
+        },
+        {
+          "action": "project.plan",
+          "label": "梳理入口和依赖"
+        },
+        {
+          "action": "project.verify",
+          "label": "核对引用范围"
+        }
+      ]
+    },
+    "review": {
+      "form": {"version":1,"fields":[],"dictionaries":[]},
+      "title": "源码审查",
+      "entry": true,
+      "steps": [
+        {
+          "action": "project.prepare",
+          "label": "核对源码范围"
+        },
+        {
+          "action": "project.review",
+          "label": "核对风险与反例"
+        },
+        {
+          "action": "project.verify",
+          "label": "核对引用范围"
+        }
+      ]
+    },
+    "diagnose": {
+      "form": {"version":1,"fields":[],"dictionaries":[]},
+      "title": "故障诊断",
+      "entry": true,
+      "steps": [
+        {
+          "action": "project.prepare",
+          "label": "核对源码范围"
+        },
+        {
+          "action": "project.diagnose",
+          "label": "追踪故障路径"
+        },
+        {
+          "action": "project.verify",
+          "label": "核对引用范围"
+        }
+      ]
+    },
+    "code": {
+      "form": {"version":1,"fields":[],"dictionaries":[]},
+      "title": "项目任务",
+      "entry": true,
+      "steps": [
+        {
+          "action": "project.prepare",
+          "label": "核对源码范围"
+        },
+        {
+          "action": "project.code",
+          "label": "执行项目任务"
+        },
+        {
+          "action": "project.verify",
+          "label": "核对执行结果"
+        }
+      ]
+    }
+  }
+}

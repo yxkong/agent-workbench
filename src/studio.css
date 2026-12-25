@@ -1,0 +1,232 @@
+dialog:has(.studio-tabs) {
+  width: 780px;
+}
+.studio-tabs {
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.studio-tabs button[aria-pressed='true'] {
+  background: var(--soft);
+  color: var(--ink);
+}
+.studio .line,
+.studio-tabs {
+  flex-wrap: wrap;
+}
+.studio .line {
+  gap: 8px;
+  align-items: center;
+}
+.studio .line label {
+  flex: 1;
+  min-width: 90px;
+  margin: 2px 0;
+}
+.studio .line .link:first-child {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+.studio-body,
+.studio-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.studio-body {
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  margin-top: 14px;
+  align-items: start;
+}
+.studio-preview,
+.studio-block {
+  border: 1px solid var(--line);
+  padding: 14px;
+  border-radius: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.studio-preview {
+  position: sticky;
+  top: 0;
+  background: var(--fill);
+}
+.studio-block {
+  margin: 0 0 10px;
+}
+.studio-block .icon {
+  width: 26px;
+  height: 28px;
+}
+.studio-block .studio-pair label {
+  min-width: 0;
+}
+.architect .sub,
+.architect .studio-block {
+  margin-top: 14px;
+}
+.studio textarea[aria-label] {
+  font:
+    12px/1.55 ui-monospace,
+    monospace;
+}
+.form-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.form-fields label.check {
+  flex-direction: row;
+  align-items: center;
+}
+.form-fields input[type='checkbox'] {
+  appearance: auto;
+  width: 16px;
+  min-height: 16px;
+}
+.form-fields span[aria-hidden] {
+  color: var(--ink);
+}
+@media (max-width: 680px) {
+  .studio-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio-preview {
+    position: static;
+  }
+}
+
+.studio .segments button {
+  padding: 0 12px;
+  flex: 0 0 auto;
+}
+.compose .studio .studio-pair label.check {
+  align-self: end;
+  justify-content: flex-start;
+  min-height: 40px;
+  margin-bottom: 7px;
+  padding-left: 12px;
+  gap: 8px;
+}
+.compose .studio-tabs button[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--ink);
+  font-weight: 600;
+}
+.studio .studio-preview h4 {
+  margin: 0;
+}
+.studio .studio-block button.link {
+  line-height: 1.5;
+  text-align: left;
+}
+.architect .steps {
+  flex-wrap: wrap;
+}
+
+/* Number and actions share the control row, independently of label margins. */
+.compose .sequence {
+  display: grid;
+  gap: 12px;
+  container-type: inline-size;
+  min-width: 0;
+}
+.sequence .studio-block {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  min-width: 0;
+}
+.sequence > .sub {
+  justify-self: start;
+}
+.compose .sequence label {
+  grid-template-columns: minmax(0, 1fr);
+  justify-content: stretch;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+.stage-head {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 10px;
+}
+.stage-head label > span {
+  color: inherit;
+  font-size: 13px;
+}
+.stage-head label {
+  grid-template-rows: subgrid;
+  grid-row: 1/3;
+}
+.stage-head label:first-of-type {
+  grid-column: 2;
+}
+.stage-head label:last-of-type {
+  grid-column: 3;
+}
+.stage-head > strong {
+  grid-row: 2;
+  grid-column: 1;
+  background: var(--soft);
+  color: var(--accent);
+  border-radius: 8px;
+  text-align: center;
+  line-height: 28px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.stage-actions {
+  display: flex;
+  grid-row: 2;
+  grid-column: 4;
+  align-items: center;
+  gap: 3px;
+}
+.stage-actions .mini {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+}
+.stage-vars {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.stage-vars .link {
+  font-size: 12px;
+  padding: 3px 0;
+}
+.stage-vars .link:disabled {
+  color: var(--muted);
+  opacity: 1;
+}
+@container (max-width:550px) {
+  .stage-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .stage-head > strong {
+    grid-row: 1;
+    grid-column: 1;
+    width: 28px;
+  }
+  .stage-actions {
+    grid-row: 1;
+    grid-column: 2;
+  }
+  .stage-head label:first-of-type,
+  .stage-head label:last-of-type {
+    grid-template-rows: auto auto;
+    grid-column: 1/-1;
+    grid-row: auto;
+  }
+}

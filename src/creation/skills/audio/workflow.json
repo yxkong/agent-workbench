@@ -1,0 +1,57 @@
+{
+  "id": "create-audio",
+  "version": "1.2.0",
+  "title": "音频制作",
+  "category": "创作",
+  "workflows": {
+    "speech": {
+      "title": "配音",
+      "reviewSubjects": [
+        "配音",
+        "朗读",
+        "语音",
+        "旁白"
+      ],
+      "entry": false,
+      "steps": [
+        {
+          "action": "media.audio.speech",
+          "label": "配音"
+        }
+      ]
+    },
+    "music": {
+      "title": "原创音乐",
+      "reviewSubjects": [
+        "配乐",
+        "音乐",
+        "原曲",
+        "歌曲",
+        "曲子",
+        "编曲",
+        "首歌",
+        "乐曲"
+      ],
+      "entry": false,
+      "steps": [
+        {
+          "action": "media.audio.music",
+          "label": "原创音乐"
+        }
+      ]
+    },
+    "effect": {
+      "title": "音效",
+      "reviewSubjects": [
+        "音效"
+      ],
+      "entry": false,
+      "steps": [
+        {
+          "action": "media.audio.effect",
+          "label": "音效"
+        }
+      ]
+    }
+  }
+}

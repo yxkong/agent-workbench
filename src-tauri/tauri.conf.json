@@ -1,0 +1,31 @@
+{
+  "productName": "Agent Workbench",
+  "identifier": "dev.agentworkbench.desktop",
+  "build": {
+    "frontendDist": "../dist/base"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "workbench",
+        "title": "Agent Workbench",
+        "width": 1220,
+        "height": 832,
+        "minWidth": 840,
+        "minHeight": 620,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; frame-src 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "icon": [
+      "../products/base/icons/icon.png",
+      "../products/base/icons/icon.icns",
+      "../products/base/icons/icon.ico"
+    ]
+  }
+}

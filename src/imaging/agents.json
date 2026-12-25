@@ -1,0 +1,20 @@
+[
+  {
+    "id": "frame",
+    "name": "图片尺寸助手",
+    "description": "调整画面比例和尺寸，导出高清 PNG。",
+    "model": null,
+    "skills": ["image-layout", "png-export"],
+    "workflow": "image-layout/resize",
+    "instructions": "根据目标比例调整图片。检查主体是否完整，需要保留边缘时选择完整显示。确认预览后另存为 PNG。"
+  },
+  {
+    "id": "convert",
+    "name": "PNG 转换助手",
+    "description": "保留原图尺寸，将图片转换为静态 PNG。",
+    "model": null,
+    "skills": ["png-export"],
+    "workflow": "png-export/convert",
+    "instructions": "按原像素尺寸转换格式，保留透明背景。请检查画面和文件尺寸后另存。"
+  }
+]

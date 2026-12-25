@@ -1,0 +1,14 @@
+.local-task-input {
+  margin-block: 0.625rem;
+}
+.local-task-input summary {
+  width: fit-content;
+  cursor: pointer;
+}
+.local-task-input pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-block-size: 12rem;
+  overflow: auto;
+  padding-inline: 0.625rem;
+}

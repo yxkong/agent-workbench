@@ -1,0 +1,9 @@
+{
+  "id": "request",
+  "name": "请求记录助手",
+  "description": "按请求号、上游请求号或会话号查找本机记录。",
+  "model": null,
+  "skills": ["request-match"],
+  "workflow": "request-match/find",
+  "instructions": "仅按所选字段精确匹配，列出本页命中时间与来源类型码。说明缺失字段和查询范围，不根据单页结果推断故障原因。"
+}

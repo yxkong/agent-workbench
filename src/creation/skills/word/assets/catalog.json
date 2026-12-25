@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "note": "内容为虚构示例；打开后更新目录与总页数字段。",
+  "templates": [
+    {
+      "id": "evergreen",
+      "file": "assets/templates/evergreen-proposal.dotx",
+      "name": "evergreen · 项目方案",
+      "use": "中文项目报告/实施方案，含封面、摘要、目录、表格与图文"
+    },
+    {
+      "id": "ink",
+      "file": "assets/templates/ink-proposal.dotx",
+      "name": "ink · 项目方案",
+      "use": "中文项目报告/实施方案，含封面、摘要、目录、表格与图文"
+    },
+    {
+      "id": "ochre",
+      "file": "assets/templates/ochre-proposal.dotx",
+      "name": "ochre · 项目方案",
+      "use": "中文项目报告/实施方案，含封面、摘要、目录、表格与图文"
+    },
+    {
+      "id": "editorial-brief",
+      "preset": "ochre",
+      "file": "assets/templates/editorial-brief.dotx",
+      "name": "编辑型 · 行动简报",
+      "use": "标题、结论、决策表与行动直接进入正文，无独立封面和目录"
+    }
+  ]
+}

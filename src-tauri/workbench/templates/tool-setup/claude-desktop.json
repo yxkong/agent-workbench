@@ -1,0 +1,1 @@
+{"schema_version":1,"template_id":"claude-desktop-v1","template_version":"1.0.0","tool":"claude-desktop","adapter_schema":"claude_gateway_import_v1","engine_contract_version":1,"client_min":"4.23118.0","client_max":"5.0.0","slots":["default"],"context_default":400000,"compact_policy":"native"}

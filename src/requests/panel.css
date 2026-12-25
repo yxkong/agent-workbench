@@ -1,0 +1,29 @@
+.request textarea {
+  font:
+    12px/1.55 ui-monospace,
+    monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.request h2 {
+  font-size: 17px;
+  margin: 12px 0 0;
+}
+.privacy {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.record {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.record span {
+  color: var(--ink);
+}

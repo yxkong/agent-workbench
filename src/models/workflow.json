@@ -1,0 +1,18 @@
+{
+  "id": "text-reply",
+  "title": "文本问答",
+  "version": "1.0.0",
+  "category": "通用",
+  "workflows": {
+    "answer": {
+      "title": "单轮文本问答",
+      "entry": true,
+      "form": { "version": 1, "fields": [], "dictionaries": [] },
+      "steps": [
+        { "action": "text.prepare", "label": "检查输入" },
+        { "action": "text.send", "label": "调用模型" },
+        { "action": "text.verify", "label": "核验回复" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "agent-workbench",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "node --experimental-strip-types scripts/product.mjs dev",
+    "build": "node --experimental-strip-types scripts/product.mjs build",
+    "desktop": "node --experimental-strip-types scripts/product.mjs desktop",
+    "bundle": "node --experimental-strip-types scripts/product.mjs bundle",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs",
+    "cargo": "node scripts/cargo.mjs"
+  },
+  "dependencies": {
+    "@aiden0z/pptx-renderer": "1.4.0",
+    "@earendil-works/pi-agent-core": "1.10.0",
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-schema": "1.10.0",
+    "@tauri-apps/api": "2.12.4",
+    "@xmldom/xmldom": "0.9.12",
+    "audiobuffer-to-wav": "1.0.0",
+    "docx": "9.16.2",
+    "docx-preview": "0.3.7",
+    "exceljs": "4.4.0",
+    "fuse.js": "7.5.0",
+    "idb-keyval": "6.3.0",
+    "jszip": "3.10.2",
+    "lucide-react": "1.71.0",
+    "markdown-it": "14.3.4",
+    "mediabunny": "1.66.8",
+    "parse5": "8.1.1",
+    "pizzip": "3.3.0",
+    "pptxgenjs": "4.0.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "tone": "15.1.22"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.4",
+    "@types/markdown-it": "14.2.0",
+    "@types/node": "22.20.5",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "playwright": "1.65.1",
+    "prettier": "3.9.10",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  },
+  "license": "MIT",
+  "description": "Open-source local AI agent workbench and extensible desktop runtime"
+}

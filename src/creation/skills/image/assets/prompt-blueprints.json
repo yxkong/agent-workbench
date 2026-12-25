@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "blueprints": [
+    {"id":"editorial-cover","use":"文章与报告封面","aspect":["3:2","16:9"],"composition":"主体位于一侧，另一侧保留完整标题区","light":"克制的方向光与低对比背景","text":"标题区不压主体","check":"主体裁切、标题安全区、无关装饰"},
+    {"id":"product-hero","use":"产品主图","aspect":["1:1","4:5"],"composition":"产品占55%到75%，轮廓清晰，少量环境","light":"柔和棚拍光与真实材质","text":"品牌与卖点另行排版","check":"比例、接口、颜色和产品细节不得改变"},
+    {"id":"portrait","use":"人物与品牌人像","aspect":["3:4","4:5"],"composition":"半身或环境人像，动作与眼神明确","light":"自然窗光或可控棚拍，肤色自然","text":"一侧留白","check":"身份、服装、手、牙齿、眼镜和眼神"},
+    {"id":"mobile-poster","use":"手机海报","aspect":["9:16"],"composition":"单一视觉焦点，上中下三段","light":"高对比并保留暗部","text":"顶部标题与底部行动区","check":"小屏可读，避免多层小字"},
+    {"id":"infographic","use":"信息图","aspect":["3:2","4:5"],"composition":"先确定节点、层级与阅读路径","light":"扁平或轻编辑插画","text":"数据与标签单独排版","check":"不编造数字，核对箭头、层级与文字"},
+    {"id":"architecture","use":"技术或架构示意","aspect":["16:9"],"composition":"模块清晰、连接明确、充分留白","light":"简洁几何与有限材质","text":"模块名称使用可编辑文本","check":"区分概念图与真实拓扑，校正关键连接"},
+    {"id":"narrative","use":"章节叙事插画","aspect":["3:2","16:9"],"composition":"从原句确定动作、人物、场景与留白","light":"同批统一光线与色板","text":"按需预留章标题","check":"对应原句，保持事实与人物关系"},
+    {"id":"storyboard","use":"视频或漫画分镜","aspect":["16:9","9:16"],"composition":"固定角色与机位体系，每格一个动作","light":"场景、时间与光线连续","text":"对白和镜头说明另存","check":"身份、服装、道具、空间与动作连续性"}
+  ]
+}

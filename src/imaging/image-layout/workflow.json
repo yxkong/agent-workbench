@@ -1,0 +1,24 @@
+{
+  "id": "image-layout",
+  "title": "图片排版",
+  "version": "1.0.0",
+  "workflows": {
+    "resize": {
+      "title": "调整画面尺寸",
+      "entry": true,
+      "steps": [
+        {
+          "action": "frame.read",
+          "label": "读取图片"
+        },
+        {
+          "action": "frame.fit",
+          "label": "调整画面"
+        },
+        {
+          "call": "png-export/encode"
+        }
+      ]
+    }
+  }
+}

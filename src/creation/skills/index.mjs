@@ -1,0 +1,6 @@
+export { PRESETS, themeFor } from './shared/theme.mjs'
+export { buildPresentation, paginate, presentationGuide } from './ppt/scripts/generate.mjs'
+export { buildDocument } from './word/scripts/generate.mjs'
+export { buildWorkbook, isScalar } from './excel/scripts/generate.mjs'
+export { readTemplate, templateSlots, updateTemplate, convertTemplate } from './shared/template.mjs'
+export { editWorkbook, workbookParts } from './excel/scripts/template.mjs'
